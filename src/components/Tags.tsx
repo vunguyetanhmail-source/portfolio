@@ -1,3 +1,3 @@
 export function Tags({ items }: { items: readonly string[] }) {
-  return <div className="tags">{items.map(item => <span className="tag" key={item}>{item}</span>)}</div>;
+  return <ul className="tags">{items.map(item => <li className="tag" key={item}>{item}</li>)}</ul>;
 }

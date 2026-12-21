@@ -1,42 +1,36 @@
-# Personal Portfolio — React
+# Vũ Nguyệt Ánh — Personal portfolio
 
-Single-page portfolio built with React, Vite, TypeScript and plain CSS. Academic Editorial × Developer Portfolio design.
+A responsive personal website built with React, TypeScript, Vite and CSS.
+
+[Website on Vercel](https://portfolio-react-iota-topaz.vercel.app/)
 
 ## Run locally
 
-Use Node.js 22.12+ (or 20.19+) and npm. From this folder:
+Use Node.js 20.19 or later in the 20.x series, or Node.js 22.12 or newer.
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
 
-Open the URL printed by Vite. To check types and build:
+Open the local URL printed by Vite.
+
+## Test and build
 
 ```sh
 npm test
-npm run typecheck
 npm run build
 npm run preview
 ```
 
-`npm install` generates `package-lock.json`; commit it after a successful install. The build output is `dist/`.
+The build runs the TypeScript checker before Vite writes its production files to `dist/`. The preview command serves that build locally.
 
 ## Structure
 
-- `src/App.tsx`: composes the single page.
-- `src/components`: section components, navigation and theme interaction.
-- `src/data`: profile, skills, research interests and the optional project list.
-- `src/styles/global.css`: shared design tokens and responsive styling.
-- `src/lib/theme.ts`: theme preference helpers.
+- `src/App.tsx` assembles the single-page layout.
+- `src/data/` contains the profile, technical skills and project entries.
+- `src/components/` contains the section components, navigation, and theme controls.
+- `src/styles/global.css` defines the color, type and layout rules.
+- `src/lib/theme.ts` and `index.html` handle theme preference and initialization.
 
-Project entries are empty until approved. The navigation and hero CTA adapt automatically. Fonts are imported through Fontsource (Instrument Serif, Inter Variable, JetBrains Mono), with system fallbacks. Actual font loading and Vietnamese glyph coverage still need verification. No backend, database or authentication is needed.
-
-## Development status
-
-- Local development: working.
-- Unit tests: 4/4 passed.
-- TypeScript type checking: passed.
-- Production build: passed.
-- Manual and responsive testing: completed.
-- Deployment: pending.
+The project section and its navigation link render only when entries are available. The light/dark preference is restored before React loads. Both the responsive menu and theme button support keyboard interaction. Inter Variable is served locally; the display name uses a system serif with Vietnamese coverage.

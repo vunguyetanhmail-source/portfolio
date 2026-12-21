@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
-export function SectionHeading({ label, id, children }: { label: string; id: string; children: ReactNode }) {
-  return <div className="section-heading"><p className="eyebrow">{label}</p><h2 id={id}>{children}</h2></div>;
+
+export function SectionHeading({ id, children }: { id: string; children: ReactNode }) {
+  return <h2 className="section-heading" id={id}>{children}</h2>;
 }
